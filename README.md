@@ -2,13 +2,13 @@
 
 ## 📄 Project Summary
 
-This project, undertaken as a data analyst for AtliQ Motors India, focuses on a detailed market study of the Indian electric and hybrid vehicle sector. The goal is to provide data-driven insights and strategic recommendations to the Chief of AtliQ Motors India, Bruce Haryali, to inform the company's expansion plans.
+A market study of electric vehicle sales in India, built in Power BI for a Codebasics resume project challenge. AtliQ Motors is a fictional company used as a practice case. The analysis covers makers, states, growth and a sales forecast to 2030, and ends with launch recommendations.
 
 ---
 
 ## ❓ Problem Statement
 
-AtliQ Motors, an automotive giant from the USA, is planning to launch its best-selling electric and hybrid vehicles in India. Currently, their market share in India is less than 2%. The task is to analyze the existing EV/Hybrid market in India, answer a set of primary and secondary research questions, and present the findings in a clear, self-explanatory dashboard to support the decision-making process.
+In this practice case, AtliQ Motors, a US car maker, is planning to launch its best-selling electric and hybrid vehicles in India. Currently, their market share in India is less than 2%. The task is to analyze the existing EV/Hybrid market in India, answer a set of primary and secondary research questions, and present the findings in a clear, self-explanatory dashboard to support the decision-making process.
 
 ---
 
@@ -23,6 +23,14 @@ The analysis is based on the following datasets:
 
 ---
 
+## 🔎 Market Facts From the Data
+
+* EV sales grew from **271,150** in fiscal year 2022 to **1,019,593** in fiscal year 2024, a yearly growth rate (CAGR) of about **94%**.
+* Total vehicle sales grew by about **13.6%** a year in the same period.
+* Across the three years, **Goa (9.8%)**, **Karnataka (7.8%)** and **Delhi (6.8%)** had the highest share of EVs in total sales.
+
+---
+
 ## 📌 Key Metrics and DAX Measures
 
 Several custom DAX measures were created to address the business questions, including:
@@ -31,7 +39,7 @@ Several custom DAX measures were created to address the business questions, incl
 * **CAGR (Compound Annual Growth Rate)**: Computes the yearly growth rate in EV and total vehicle sales between 2022 and 2024.
 * **Revenue Growth Rate**: Estimates revenue growth using average unit prices of EVs.
 * **Top N/Bottom N Ranking Filters**: Used to dynamically filter states or makers based on top or bottom N performance in penetration or sales.
-* **Forecasting Future Sales**: Projects sales for 2030 using CAGR assumptions.
+* **Forecasting Future Sales**: Projects sales for 2030 using CAGR assumptions. This is a simple projection: growth this fast is unlikely to continue for six years.
 
 ---
 
@@ -55,14 +63,13 @@ Several custom DAX measures were created to address the business questions, incl
 * **Customer Preferences**: Cost savings, environmental impact, tax benefits, and smart features.
 * **Govt Incentives**: Higher for 4W (FAME-II, Section 80EEB) vs 2W.
 * **Charging Infra Correlation**: States with strong infra (Delhi, KA, MH) show higher penetration.
-* **Brand Ambassador**: Recommended **Ranveer Singh** for mass appeal and tech image.
 * **Ideal State for Manufacturing**: Tamil Nadu — due to policy, infra, skilled labor, and stability.
 
 ---
 
 ## 🚀 Top 3 Strategic Recommendations
 
-1. **Launch Strategy**: Use a dual EV/Hybrid launch model + Brand ambassador for reach.
+1. **Launch Strategy**: Use a dual EV/Hybrid launch model to reach more of the market.
 2. **Manufacturing + Infra**: Set up unit in TN + Charging infra across target markets.
 3. **Product & Support**: Deliver high-quality vehicles with strong after-sales and support.
 
@@ -72,6 +79,6 @@ Several custom DAX measures were created to address the business questions, incl
 
 * Microsoft Power BI
 * Power Query
-* DAX (Advanced Level)
+* DAX
 * Excel for initial data validation
 * Government reports & market insights for secondary research
